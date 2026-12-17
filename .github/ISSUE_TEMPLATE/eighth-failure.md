@@ -1,6 +1,6 @@
 ---
-name: Eighth failure mode
-about: A guard failure that ends in execution and is not one of the seven
+name: Fourteenth failure mode
+about: A guard failure that ends in execution and is not one of the thirteen
 title: "[failure] "
 labels: failure-mode
 ---

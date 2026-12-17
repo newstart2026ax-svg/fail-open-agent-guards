@@ -1,6 +1,6 @@
 ---
 name: Framework result
-about: Report how a framework or guard library does against the seven cases
+about: Report how a framework or guard library does against the thirteen cases
 title: "[result] <framework> <version>"
 labels: framework-result
 ---
